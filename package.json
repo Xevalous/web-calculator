@@ -1,15 +1,14 @@
 {
-    "name": "calulator",
+    "name": "web-calculator",
     "version": "1.0.0",
-    "description": "This is just a calculator",
-    "main": "index.js",
+    "description": "Aplikasi kalkulator web sederhana dengan HTML, Tailwind CSS, dan JavaScript.",
     "scripts": {
-        "build": "tailwindcss -o ./public/css/min.style.css --minify"
+        "build": "tailwindcss -i ./src/css/tailwind.style.css -o ./public/css/min.style.css --minify"
     },
     "keywords": [],
-    "author": "VEXG",
+    "author": "Xevalous",
     "license": "MIT",
-    "dependencies": {
+    "devDependencies": {
         "tailwindcss": "^2.2.17"
     }
 }

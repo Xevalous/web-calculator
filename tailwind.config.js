@@ -1,9 +1,9 @@
 module.exports = {
     purge: {
         enabled: true,
-        content: ['./index.html', './public/css/style.css', './public/js/script.js'],
+        content: ['./index.html', './public/js/script.js'],
     },
-    darkMode: false, // or 'media' or 'class'
+    darkMode: false,
     theme: {
         fontFamily: {
             poppins: '"Poppins", sans-serif',
