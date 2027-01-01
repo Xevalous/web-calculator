@@ -6,7 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="public/css/min.style.css">
-    <title>Calculatorr</title>
+    <title>Calculator</title>
 </head>
 
 <body class="bg-c1 font-poppins h-full w-full">
@@ -20,25 +20,25 @@
             </form>
 
             <div class="md-max:h-c80 p-6 pt-4 text-gray-200 grid grid-cols-4 gap-5 outline-none">
-                <button onclick="clear_()"
-                    class="col-span-3 text-xl font-bold bg-c1 rounded-2xl p-1 py-2 transform outline-none hover:scale-105 transition-all delay-25">C</button>
-                <button onclick="display('%')" class="hover text-2xl py-1">%</button>
-                <button onclick="display('1')" class="hover num-text">1</button>
-                <button onclick="display('2')" class="hover num-text">2</button>
-                <button onclick="display('3')" class="hover num-text">3</button>
-                <button onclick="display('÷')" class="hover text-3xl py-1">&divide;</button>
-                <button onclick="display('4')" class="hover num-text">4</button>
-                <button onclick="display('5')" class="hover num-text">5</button>
-                <button onclick="display('6')" class="hover num-text">6</button>
-                <button onclick="display('×')" class="hover text-3xl py-1">&times;</button>
-                <button onclick="display('7')" class="hover num-text">7</button>
-                <button onclick="display('8')" class="hover num-text">8</button>
-                <button onclick="display('9')" class="hover num-text">9</button>
-                <button onclick="display('-')" class="hover text-3xl py-1">-</button>
-                <button onclick="display('.')" class="hover num-text">.</button>
-                <button onclick="display('0')" class="hover num-text">0</button>
-                <button onclick="evaluate_()" class="hover text-3xl py-1">=</button>
-                <button onclick="display('+')" class="hover text-3xl py-1">+</button>
+                <button type="button" onclick="clearDisplay()"
+                    class="col-span-3 text-xl font-bold bg-c1 rounded-2xl p-1 py-2 transform outline-none hover:scale-105 transition-all delay-c25">C</button>
+                <button type="button" onclick="display('%')" class="hover text-2xl py-1">%</button>
+                <button type="button" onclick="display('1')" class="hover num-text">1</button>
+                <button type="button" onclick="display('2')" class="hover num-text">2</button>
+                <button type="button" onclick="display('3')" class="hover num-text">3</button>
+                <button type="button" onclick="display('÷')" class="hover text-3xl py-1">&divide;</button>
+                <button type="button" onclick="display('4')" class="hover num-text">4</button>
+                <button type="button" onclick="display('5')" class="hover num-text">5</button>
+                <button type="button" onclick="display('6')" class="hover num-text">6</button>
+                <button type="button" onclick="display('×')" class="hover text-3xl py-1">&times;</button>
+                <button type="button" onclick="display('7')" class="hover num-text">7</button>
+                <button type="button" onclick="display('8')" class="hover num-text">8</button>
+                <button type="button" onclick="display('9')" class="hover num-text">9</button>
+                <button type="button" onclick="display('-')" class="hover text-3xl py-1">-</button>
+                <button type="button" onclick="display('.')" class="hover num-text">.</button>
+                <button type="button" onclick="display('0')" class="hover num-text">0</button>
+                <button type="button" onclick="evaluateExpression()" class="hover text-3xl py-1">=</button>
+                <button type="button" onclick="display('+')" class="hover text-3xl py-1">+</button>
             </div>
         </div>
     </div>
