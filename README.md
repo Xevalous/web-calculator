@@ -1,6 +1,6 @@
 # Web Calculator
 
-Aplikasi kalkulator web sederhana yang saya buat secara otodidak menggunakan HTML, Tailwind CSS, dan JavaScript.
+Aplikasi kalkulator web sederhana yang saya buat menggunakan HTML, Tailwind CSS, dan JavaScript.
 
 ## Fitur
 
